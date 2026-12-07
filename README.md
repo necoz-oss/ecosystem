@@ -36,15 +36,17 @@ An independent dashboard that visualizes Necoz's open-source activity and reposi
 
 ## 🌱 Built Something Inspired by Necoz?
 
-We'd love to see it! Developer tools, libraries, applications, games, educational resources, and other creative experiments are all welcome.
+Have you built an open-source project inspired by Necoz, our community, or any of our OSS projects?
 
-Open an [issue](https://github.com/necoz-oss/ecosystem/issues/new) or a [pull request](https://github.com/necoz-oss/ecosystem/compare) and tell us a little about your project:
+We'd love to showcase it here! 😸
 
-- Project name and creator
-- Short description and project URL
-- Source repository, if available
-- Connection to Necoz
-- Optional screenshot
+Simply open a [pull request](https://github.com/necoz-oss/ecosystem/compare) and add your project to the list.
+
+Your project doesn't need to be big, popular, or even finished. Small tools, experimental ideas, and little side projects are all welcome!
+
+Keep your ownership, your identity, and your creativity.
+
+Let's grow the Necoz ecosystem together, one little project at a time! 🐈💚
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for a few helpful details.
 
